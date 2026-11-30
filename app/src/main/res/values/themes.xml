@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.ThePower" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#C5A3FF</item>
+        <item name="colorOnPrimary">#29104A</item>
+        <item name="android:windowBackground">#15121B</item>
+        <item name="android:statusBarColor">#15121B</item>
+        <item name="android:navigationBarColor">#15121B</item>
+    </style>
+</resources>
